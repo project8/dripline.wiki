@@ -1,3 +1,6 @@
+# *This wiki is now deprecated.  All changes should be made to the documentation files in the main repository.*
+
+
 The following sections summarize various convention which all dripline-compliant implementations should strive to follow.
 
 [Exchanges](#amqp-exchanges)  
