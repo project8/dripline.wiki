@@ -1,3 +1,5 @@
+# *This wiki is now deprecated.  All changes should be made to the documentation files in the main repository.*
+
 # Dripline
 
 ## Current Version
