@@ -1,3 +1,6 @@
+# *This wiki is now deprecated.  All changes should be made to the documentation files in the main repository.*
+
+
 This page is intended to take effect starting with v2.1.0 of the dripline spec. The following terms are often used intuitively, but are given the following definitions in the context of the dripline standard. This is done to facilitate precise communication.
 
 ### endpoint
